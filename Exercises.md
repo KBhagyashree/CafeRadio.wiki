@@ -10,3 +10,6 @@ Output:
 Observation:
 The derived class's destructor print statement was not printed.
 
+### References
+Basic Constructor, Destructor and Virtual Destructor: http://www.programmerinterview.com/index.php/c-cplusplus/virtual-destructors/
+
