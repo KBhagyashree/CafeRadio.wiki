@@ -14,6 +14,7 @@ The derived class's destructor print statement was not printed.
 Convert the base class destructor into a virtual destructor.
 
 Output:
+
 ![EX#2_Output](https://github.com/KBhagyashree/CafeRadio/blob/feature/EX%232-virtual-destructor/exercise_outputs/EX%232Result.png)
 
 Observation:
